@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@font-face { font-family: 'Playfair Display'; font-style: normal; font-display: swap; font-weight: 400 700; src: url('https://fonts.gstatic.com/s/playfairdisplay/v37/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvXDXbtY.woff2') format('woff2'); }
+@font-face { font-family: 'DM Sans'; font-style: normal; font-display: swap; font-weight: 400 600; src: url('https://fonts.gstatic.com/s/dmsans/v15/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAop1hTmf3ZGMZpg.woff2') format('woff2'); }
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 145 40% 12%;
+  --card: 140 20% 97%;
+  --card-foreground: 145 40% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 145 40% 12%;
+  --primary: 145 40% 12%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 140 20% 97%;
+  --secondary-foreground: 145 40% 12%;
+  --muted: 140 18% 95%;
+  --muted-foreground: 145 20% 35%;
+  --accent: 42 70% 50%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 140 18% 86%;
+  --input: 140 18% 86%;
+  --ring: 42 70% 50%;
+  --radius: 0.5rem;
+  --section-bg: 140 20% 97%;
+  --hero-bg: 42 30% 95%;
+}
+
+* { border-color: hsl(var(--border)); }
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: 'DM Sans', system-ui, sans-serif;
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif; }
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
